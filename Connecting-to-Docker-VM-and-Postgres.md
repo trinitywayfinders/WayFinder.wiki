@@ -4,5 +4,5 @@ ssh -i [YOUR_PATH_TO_PRIVATE_KEY] [YOUR_USERNAME]@35.246.14.12
 
 - To connect to Postgres:
 
-From your VM:  
+From your VM run the following command:
 psql -h 35.246.14.12 -p 5432 -U postgres
