@@ -2,7 +2,7 @@
 
 ssh -i [YOUR_PATH_TO_PRIVATE_KEY] [YOUR_USERNAME]@35.246.14.12
 
-Docker external IP address: 172.17.0.1
+Docker etcd external IP address: 172.17.0.1
 
 - To connect to Postgres:
 
