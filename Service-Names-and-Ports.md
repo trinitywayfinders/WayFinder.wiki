@@ -1,0 +1,11 @@
+# When a new service is added, please add the ports reserved for it here
+**Do not use, commonly used ports**
+
+|Name of the Service|Reserved Ports|Comments|
+|------------------|---------------|--------|
+|AuthenticationServer | 8080 | |
+|HighLevelAPI | 8081 | |
+|RoutingService | 11223 | Routing LL API|
+|Consul/Nginx| 8500, 8300, 8600, 8301, 8302| |
+|ETCD| 2379, 2380 | |
+|MySQL| 3306 | |
