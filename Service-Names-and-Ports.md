@@ -9,3 +9,4 @@
 |Consul/Nginx| 8500, 8300, 8600, 8301, 8302| |
 |ETCD| 2379, 2380 | |
 |MySQL| 3306 | |
+|EnvironmentMetricsService| 22113 | Starting with Weather metrics|
